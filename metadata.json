@@ -1,0 +1,5 @@
+{
+  "name": "WoozAPI",
+  "description": "Gerenciador de instâncias e webhooks para API de integração.",
+  "requestFramePermissions": []
+}
